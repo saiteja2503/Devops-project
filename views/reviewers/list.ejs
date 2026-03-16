@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Reviewers</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h3>RRS</h3>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/papers/upload">Upload Paper</a>
+<a href="/papers">View Papers</a>
+<a href="/reviewers/add">Add Reviewer</a>
+<a href="/reviewers">View Reviewers</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+
+<div class="main">
+
+<div class="card">
+
+<h2>Reviewers</h2>
+
+<br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+<th>Email</th>
+<th>Expertise</th>
+<th>Publications</th>
+<th>Experience</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<% reviewers.forEach(r => { %>
+
+<tr>
+
+<td><%= r.name %></td>
+
+<td><%= r.email %></td>
+
+<td><%= r.expertise %></td>
+
+<td><%= r.publications %></td>
+
+<td><%= r.experience %></td>
+
+</tr>
+
+<% }) %>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

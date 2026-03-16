@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Research Papers</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h3>RRS</h3>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/papers/upload">Upload Paper</a>
+<a href="/papers">View Papers</a>
+<a href="/reviewers/add">Add Reviewer</a>
+<a href="/reviewers">View Reviewers</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+
+<div class="main">
+
+<div class="card">
+
+<h2>Research Papers</h2>
+
+<br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Title</th>
+<th>Category</th>
+<th>Year</th>
+<th>PDF</th>
+<th>Recommend</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+<% papers.forEach(paper => { %>
+
+<tr>
+
+<td><%= paper.title %></td>
+
+<td><%= paper.category %></td>
+
+<td><%= paper.year %></td>
+
+<td>
+
+<a href="/uploads/<%= paper.pdf %>" class="btn">
+View PDF
+
+</a>
+
+</td>
+
+<td>
+
+<a href="/papers/<%= paper._id %>/recommend" class="btn">
+
+Recommend Reviewers
+
+</a>
+
+</td>
+
+</tr>
+
+<% }) %>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>

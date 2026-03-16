@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Add Reviewer</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h3>RRS</h3>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/papers/upload">Upload Paper</a>
+<a href="/papers">View Papers</a>
+<a href="/reviewers/add">Add Reviewer</a>
+<a href="/reviewers">View Reviewers</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+
+<div class="main">
+
+<div class="card">
+
+<h2>Add Reviewer</h2>
+
+<form action="/reviewers/add" method="POST">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Expertise</label>
+<input type="text" name="expertise">
+
+<label>Publications</label>
+<input type="number" name="publications">
+
+<label>Experience</label>
+<input type="text" name="experience">
+
+<br>
+
+<button type="submit">Add Reviewer</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

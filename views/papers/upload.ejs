@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Upload Paper</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h3>RRS</h3>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/papers/upload">Upload Paper</a>
+<a href="/papers">View Papers</a>
+<a href="/reviewers/add">Add Reviewer</a>
+<a href="/reviewers">View Reviewers</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="card">
+
+<h2>Upload Research Paper</h2>
+
+<form action="/papers/upload" method="POST" enctype="multipart/form-data">
+
+<label>Title</label>
+<input type="text" name="title">
+
+<label>Author</label>
+<input type="text" name="author">
+
+<label>Category</label>
+<input type="text" name="category">
+
+<label>Keywords</label>
+<input type="text" name="keywords">
+
+<label>Year</label>
+<input type="number" name="year">
+
+<label>PDF</label>
+<input type="file" name="pdf">
+
+<button type="submit">Upload Paper</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

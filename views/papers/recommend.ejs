@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Recommended Reviewers</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h3>RRS</h3>
+
+<a href="/dashboard">Dashboard</a>
+<a href="/papers/upload">Upload Paper</a>
+<a href="/papers">View Papers</a>
+<a href="/reviewers/add">Add Reviewer</a>
+<a href="/reviewers">View Reviewers</a>
+<a href="/logout">Logout</a>
+
+</div>
+
+
+<div class="main">
+
+<div class="card">
+
+<h2>Recommended Reviewers</h2>
+
+<br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+<th>Expertise</th>
+<th>Publications</th>
+<th>Experience</th>
+<th>Score</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<% recommended.forEach(r => { %>
+
+<tr>
+
+<td><%= r.reviewer.name %></td>
+
+<td><%= r.reviewer.expertise %></td>
+
+<td><%= r.reviewer.publications %></td>
+
+<td><%= r.reviewer.experience %></td>
+
+<td><%= r.score.toFixed(2) %></td>
+
+</tr>
+
+<% }) %>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
